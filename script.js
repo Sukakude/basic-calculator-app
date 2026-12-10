@@ -18,9 +18,9 @@ function divide(numerator, denominator) {
     return numerator / denominator;
 }
 
-const num1 = 0;
-const num2 = 0;
-const operator = '';
+let num1 = 0;
+let num2 = 0;
+let operator = '';
 
 function operate(operator, num1, num2) {
     switch(operator) {
@@ -34,3 +34,24 @@ function operate(operator, num1, num2) {
             return divide(num1, num2);
     }
 }
+
+const display = document.querySelector("#screen");
+const calculatorButtons = document.querySelectorAll(".btn");
+
+calculatorButtons.forEach(btn => {
+        btn.addEventListener("click", (e) => {
+            switch(e.target.textContent) {
+                case 'DEL':
+                    display.textContent = display.textContent.slice(0, -1);
+                    break;
+                case 'C':
+                    display.textContent = "";
+                    break;
+                case '=':
+                    alert(num1 + num2);
+                    break;
+                default:
+                    display.textContent += e.target.textContent;
+            }
+    });
+});
