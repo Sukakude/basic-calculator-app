@@ -1,0 +1,118 @@
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100vw;
+    font-size: 14px;
+    padding: 10px 60px;
+    color: #334155;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    border-bottom: 2px solid #0F172A;
+}
+
+.left-links, .right-links ul {
+    display: flex;
+    align-items: center;
+}
+
+.left-links {
+    gap: 10px;
+    color: #0F172A;
+}
+
+.left-links i {
+    font-size: 30px;
+}
+
+.right-links ul {
+    gap: 30px;
+    list-style: none;
+}
+
+.right-links ul li a {
+    text-decoration: none;
+    color: #0F172A;
+}
+
+.calculator {
+    margin: 35px auto;
+    border: 3px solid #cacaca;
+    background-color: #334155;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+}
+
+#screen {
+    padding-top: 15px;
+    box-sizing: border-box;
+    width: 100%;
+    background: #000;
+    height: 50px;
+    font-family: 'Courier New', Courier, monospace; /* Monospace prevents numbers from jumping */
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #cacaca;
+    text-align: right;
+}
+
+.output {
+    padding-top: 5px;
+    box-sizing: border-box;
+    width: 100%;
+    background: #000;
+    height: 35px;
+    font-family: 'Courier New', Courier, monospace; /* Monospace prevents numbers from jumping */
+    font-size: 1.5rem;
+    color: #cacaca69;
+    text-align: right;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    height: 100%;
+    flex: 1;
+}
+
+.btn {
+    color: #0F172A;
+    background-color: #ebecf0;
+    padding: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 150px;
+    flex: 1;
+}
+
+.operator {
+    background-color: #0F172A;
+    color: #ebecf0;
+}
