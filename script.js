@@ -17,3 +17,7 @@ function divide(numerator, denominator) {
     }
     return numerator / denominator;
 }
+
+const num1 = 0;
+const num2 = 0;
+const operator = '';
