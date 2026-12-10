@@ -116,3 +116,11 @@ input[type="number"] {
     background-color: #0F172A;
     color: #ebecf0;
 }
+
+.equal {
+    background-color: #28a745;
+}
+
+.clear {
+    background-color: #ff0e0e;
+}
